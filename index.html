@@ -7,6 +7,99 @@
 .season-mark{display:inline-block;width:25px;height:27px;vertical-align:middle;margin-left:12px;opacity:.9;flex:none}.season-heading{display:flex;align-items:center;gap:4px}.season-heading .season-mark{width:30px;height:32px}.board-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.board-head button{font-size:13px;padding:8px 12px}.entry{padding:19px 0}.entry b{margin-bottom:5px}.entry div{line-height:1.8}.entry small{display:block;margin-top:6px}#boardStatus{margin:15px 0}
 
 .season-lights{display:block;width:min(100%,300px);height:auto;margin:14px auto 22px;pointer-events:none;opacity:.88}.season-lights path,.season-lights line{stroke-linecap:round;stroke-linejoin:round}.season-lights .bulb{stroke:#a29b7f;stroke-width:.35}
+:root {
+  --paper: #f7f4ed;
+  --ink: #29332c;
+  --muted: #626b60;
+  --line: #dad8cc;
+  --green: #3c5244;
+  --card-paper: #fdfbf5;
+  --heading-font: Georgia, AppleMyungjo, "Noto Serif CJK KR", Batang, serif;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.74;
+  background: radial-gradient(ellipse at 50% 0, #eee8d859, transparent 33rem), var(--paper);
+}
+
+header {
+  min-height: 56px;
+  background: #f7f4edf5;
+  line-height: 1.4;
+}
+
+header b, h1, h2, .stat strong, #personalLetter .to {
+  font-family: var(--heading-font);
+}
+
+header b, h1, h2, #personalLetter .to { font-weight: 500; }
+h1 { font-size: clamp(56px, 12vw, 104px); letter-spacing: -.06em; }
+h2 { letter-spacing: -.045em; line-height: 1.3; }
+.eyebrow { letter-spacing: .13em; }
+#track { height: 2px; }
+#section, .stat strong { font-variant-numeric: tabular-nums; }
+main { padding-top: clamp(33px, 6vw, 48px); }
+
+.stats {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card-paper);
+}
+
+.stat:nth-child(even) { border-right: 0; }
+.stat:nth-last-child(-n + 2) { border-bottom: 0; }
+.stat strong { letter-spacing: -.045em; }
+
+.primary, .secondary {
+  min-height: 44px;
+  border-radius: 7px;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+
+.secondary { background: #fdfbf56e; }
+.primary:disabled { opacity: .6; cursor: default; }
+button:focus-visible, a:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .primary:not(:disabled):hover { background: #314539; }
+  .secondary:not(:disabled):hover { background: #efebdf; }
+}
+
+input, select, textarea, .notice {
+  border-radius: 7px;
+  background: var(--card-paper);
+}
+
+.thumb {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--card-paper);
+}
+
+.thumb img { background: #ebe8df; }
+.letter { line-height: 2; }
+.letter p { margin-bottom: 22px; }
+
+#personalLetter {
+  border-color: var(--line);
+  border-radius: 8px;
+  background: var(--card-paper);
+  box-shadow: 0 8px 22px #3c52440a;
+}
+
+#personalLetter .verse { color: var(--green); }
+
+@media (max-width: 420px) {
+  main { padding-inline: 20px; }
+  .stat { padding: 16px; }
+  .nav { gap: 8px; margin-top: 32px; }
+  .nav button { padding-inline: 12px; }
+}
 </style></head><body><header><b>143</b><span id="section">01 / 07</span></header><div id="track"></div><main>
 <section class="page active"><svg class="season-lights" viewBox="0 0 300 38" aria-hidden="true" focusable="false"><path d="M2 3 Q76 39 150 12 Q224 39 298 3" fill="none" stroke="#788675" stroke-width="1.2"/><g transform="translate(17 10.35)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#c6a36b"/></g><g transform="translate(43 18.46)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#b47970"/></g><g transform="translate(69 22.79)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#8b9e83"/></g><g transform="translate(95 23.33)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#e3c68c"/></g><g transform="translate(121 20.09)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#c6a36b"/></g><g transform="translate(150 12.00)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#b47970"/></g><g transform="translate(179 20.09)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#8b9e83"/></g><g transform="translate(205 23.33)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#e3c68c"/></g><g transform="translate(231 22.79)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#c6a36b"/></g><g transform="translate(257 18.46)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#b47970"/></g><g transform="translate(283 10.35)"><path d="M0 0v4" stroke="#788675" stroke-width="1"/><rect x="-1.8" y="3" width="3.6" height="2.6" rx=".7" fill="#788675"/><path class="bulb" d="M-1.6 5.3 Q-5 9 -3 12 Q0 15 3 12 Q5 9 1.6 5.3Z" fill="#8b9e83"/></g></svg><div class="eyebrow">2025 — 2026 / FINAL REPORT</div><h1>143<span style="color:#899783">.</span></h1><h2 class="season-heading">회기 종료 보고서<svg class="season-mark" viewBox="0 0 32 36" aria-hidden="true"><path d="M16 3 7 15h5L4 25h24l-8-10h5Z" fill="#8b9e83" stroke="#536c55" stroke-width=".8" stroke-linejoin="round"/><path d="M16 25v6" stroke="#9c785b" stroke-width="3" stroke-linecap="round"/><circle cx="13" cy="19" r="1.3" fill="#b47970"/><circle cx="20" cy="22" r="1.3" fill="#c6a36b"/><path d="m16 0 1 2 2 .4-2 1-.4 2-1-2-2-1 2-.4Z" fill="#c6a36b"/></svg></h2><p>1국 4팀 3순<br/><span class="small">2025.12.07 — 2026.11.29</span></p><div class="nav"><button class="primary" data-next="">보고서 열기 →</button></div></section>
 <section class="page"><div class="eyebrow">01 / Overview</div><h2>숫자로 보는 143</h2><div class="stats"><div class="stat"><strong>358일</strong><small>첫날과 마지막 날 포함</small></div><div class="stat"><strong>15명</strong><small>순원</small></div><div class="stat"><strong>1명</strong><small>순장</small></div><div class="stat"><strong>42회</strong><small>순모임</small></div></div><hr/><div class="small">회기 진행률</div><div style="height:7px;background:var(--green);margin:12px 0"></div><strong>100%</strong><h3 class="profile-heading">143의 다섯 가지 특징</h3><div id="profile"></div><div class="nav"><button class="secondary" data-prev="">이전</button><button class="primary" data-next="">다음 →</button></div></section>
